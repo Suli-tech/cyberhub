@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cybersecurity Hub · Email Security</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <nav class="sidebar">
+      <h2>Sections</h2>
+      <a href="vpn.html">VPN</a>
+      <a href="dns.html">DNS</a>
+      <a href="passwords.html">Passwords</a>
+      <a href="breaches.html">Breaches</a>
+      <a href="2fa.html">2FA</a>
+      <a href="privacy.html">Privacy Tools</a>
+      <a href="messaging.html">Secure Messaging</a>
+      <a class="active" href="email.html">Email Security</a>
+    </nav>
+
+    <main class="content">
+      <header class="content-header">
+        <h1>Email Security</h1>
+        <button id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      </header>
+
+      <section>
+        <h2>Providers</h2>
+        <ul>
+          <li>Proton Mail. End to end between Proton users. Bridge for clients.</li>
+          <li>Tutanota. Encrypted mail and calendar.</li>
+          <li>StartMail. Good IMAP with privacy focus.</li>
+        </ul>
+        <p>
+          <a class="btn" href="https://proton.me/mail" target="_blank" rel="noopener">Proton Mail</a>
+          <a class="btn" href="https://tutanota.com" target="_blank" rel="noopener">Tutanota</a>
+          <a class="btn" href="https://www.startmail.com" target="_blank" rel="noopener">StartMail</a>
+        </p>
+      </section>
+
+      <section>
+        <h2>Account hardening</h2>
+        <ul>
+          <li>Enable 2FA. Prefer authenticator or hardware key.</li>
+          <li>Use a unique strong password.</li>
+          <li>Set recovery email and phone you control.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Phishing checks</h2>
+        <ul>
+          <li>Inspect sender address. Not the display name.</li>
+          <li>Hover links. Check the real domain.</li>
+          <li>Do not open unexpected attachments.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Aliases and throwaways</h2>
+        <ul>
+          <li>Use aliases for sign ups.</li>
+          <li>Use SimpleLogin or Relay to mask real address.</li>
+          <li>Route junk to separate inboxes.</li>
+        </ul>
+        <p>
+          <a class="btn" href="https://simplelogin.io" target="_blank" rel="noopener">SimpleLogin</a>
+          <a class="btn" href="https://relay.firefox.com" target="_blank" rel="noopener">Firefox Relay</a>
+        </p>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
